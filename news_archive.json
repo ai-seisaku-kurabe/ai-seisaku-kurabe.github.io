@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 07:01",
- "updated_utc": "2026-12-08T07:01:11Z",
+ "updated": "2026-12-09 05:23",
+ "updated_utc": "2026-12-09T05:23:53Z",
  "domains": [
   "財政",
   "外交・安保",
@@ -21,11 +21,163 @@
  },
  "items": [
   {
+   "t": "規制委、浜岡原発の再稼働審査凍結へ",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RRDIxZFFJS0JJSDV3cHhzWkE3QXN0a1RBaGZNRVZhcHRFcmVEQk5fWnlEaWJ2bHUyeFc4MUgxZkRuWVliTGVtcUY3d21VQ3JVVTBxV2V3?oc=5",
+   "s": "徳島新聞デジタル",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "浜岡原発の再稼働、審査凍結議論",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ROUExQUJBTzBSVUhfanNjcnh2R2dPeGJaaUR4QWJlbFl3bzFYeWZqcVlZR1R0MzhUSmh0VkdhZXg3UTNfY0NqV2paNE5yUThZZzNZaEkzcUs5QzFfY2c?oc=5",
+   "s": "下野新聞社",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "浜岡原発のデータ不正、「自律的な改善が見込める状態」まで再稼働を審査せず…原子力規制委員会",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vUGNSSVRUaUQ4bXhtUkN4OXZvVlZBQnBiY3JFSVRGX0V3bjhCc1kweU96UjYyMnNOQkNhc3NBQU1wVWV0QXhOLU5nUFZqOVlKVnBDVVZtOTBoMFozLVBsdm1vaVg?oc=5",
+   "s": "読売新聞",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "浜岡再稼働の審査凍結へ、規制委 追加検査方針、耐震不正「最悪」 | | 全国のニュース",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45ZjM2aUlTdmpDaXFOaXdxRTQ3Rno3X2ZnZUM0UzY4R2RRQzNPVkhtbjBMUFc0Z3MyV1E4N1U2RjZXdWhRcGtJSnhGTUk5ZURFOWpzbFpB?oc=5",
+   "s": "佐賀新聞",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "浜岡再稼働の審査凍結へ、規制委 追加検査方針、耐震不正「最悪」",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NdTh0ZHV3allqYUpLLXo3UFlOLTJHVmVUanJQVTZGRmU3aUJocUJ4cldGT3VkVFJyalF4dmxyM2lTZEdIWFUtRG93MWRteGFxaWZRclFRdjlBSE9EVmc?oc=5",
+   "s": "新潟日報",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "参議院 野党5党 消費税減税法案“議論深まらず さらに審議を”",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MRkM3WWxTODNTTl9mUUVqVno3cmM0d21MRS1EOFJqRW4xdkJYb3J1Mk0zamoydzRYWVpWRUFMV0ROWWlZQzNXLWRCbFhzUUlRWF81c3pjRnQ5ZmtjN2hz?oc=5",
+   "s": "NHKニュース",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "原子力規制委、浜岡原発不正で中部電に追加検査へ 再稼働審査を凍結",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DLWVNaUNxNVY4TVRRVTJNOFZtWFBKa2N4QUJWSEFqdTNuT2lVZS04ekE5RzRFTXZQNEdKNEJFdU9EMkFFNFU2U2VvUm5NZGh6OUxFRmZrYXRPZHI4R0dkbXZRNlhTbnp2VHJ5MA?oc=5",
+   "s": "日本経済新聞",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "データ不正の代償 規制委処分、中部電に打撃 国の原発計画にも影",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GdlBwNGJGdkJwdk5FUkpDdXMzZWY3Umk4MTZDU3ViY0Y5cEZOX2o1T3MzeUJYbFhOcC1kVVdfZWJQb3YtdzAtZW04U0JIOXZJTEw1WjEwRlJ2bWdqUGtsQjJOc2NFOVU?oc=5",
+   "s": "朝日新聞",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "【速報】規制委、浜岡原発の再稼働審査凍結へ",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uRGRwVW1aZXJBaGRqYmRwV0JldXBEZ1dWbUtzNlRBYl9IZ1RrNThwNDhjMlhMOWFYOHUzVURWUGlaU1hZcGxHU3lsUQ?oc=5",
+   "s": "47NEWS",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "「消費減税法案」公明と国民は反対へ 11日の採決目指す与党、さらなる審議求める野党 1週間程度の会期延長論",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JZGJsWjQ4c3NJZXVrQURlbmwyNXhab04xeXVKNkpLakVzNVBoUmxLLXhMTWRac0hMTC1aM2E0SjZmWWZsRTZyZkxpMDRTZw?oc=5",
+   "s": "FNNプライムオンライン",
+   "d": [
+    "財政"
+   ],
+   "p": [
+    "komei"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "t": "高市首相「私の悲願だった」消費税減税の財源は？2年後は？ 消費者も農家も心配なのに",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92UzVlSF85NE41MkV6dlM2QTZoaHN4QjBxS01UWjlVVnBYZm8zYTFPSlNsUFVWTTJiSFZLTGpEcTMyRjVsb1N3eGJFYmZKQU5Tb0NR?oc=5",
+   "s": "東京新聞",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "防衛費巡る攻防 首相は「板挟み」",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9URl85SURWT3JpWG5lZ3ZnRFJQOXhVelpoOTF0cTNLNHRYRmUwUzJnX0xXTjZPcG12M25iRXA4MWlGSElSU01lamxHTGU0bG9p?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
    "t": "防衛費増額、米の期待に理解 小泉氏「同盟国として当然」",
    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VWm5zemRTVVRNXzhwT2hXT0JvelFmUzZydGU2aU9rVVBmdnd1MFdadWVtX1FjcmhBR21TOERtNUtOTmFsYWo0aVZyVll2VjBRSlh4UmVhVDUyWFRWSV9qNVBZVQ?oc=5",
    "s": "時事ドットコム",
    "d": [
     "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "米上院の外交トップ、日本へ防衛費増額要求 「同盟維持へ支出増を」",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14cjFkR29EUVY2Z2Jod1dMWVNFLXlNUUU2WVBDODRocVBtcXVUN2hOaG5vcUw2SGZ1UWQtbUNNdFFjVjlKeGhhUEZERUUwMnRJYVVKNzZaUmQ1Rm9wQWR6RnU0SnZKOFlERlg4ZA?oc=5",
+   "s": "日本経済新聞",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "消費税減税法案「反対」で公明が最終調整、「要求」に政府の回答得られず…国民民主も反対の方向で調整",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BUE9UMURBVWNmRnhLWVNNU1FqT2t2dmFwaEFRa1pOYTBsWUlDSnItQzJmbDExZFp4Si1xYkJZRnlOendnamppMGJFdEJjMGo0Vl84VzlzaEEtTzNLVjhQV1Zna0dhZw?oc=5",
+   "s": "読売新聞",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "消費税減税で外食クーポン券、7%分の発行を支援へ 1店舗で30万円補助",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVWd0U25NSTQ1dE5IT0x0TnUzeUIwdTZFQmpTNTluNXNleFVYeDUyZ1gzTXhSRmM3Ym04Nmo5NTUxdzdNQ0RnYWlVTHEtYmJNMkpMTHhCQ25PWDBaWE54cTc1YjlDaGNxUy05ZA?oc=5",
+   "s": "日本経済新聞",
+   "d": [
+    "財政"
    ],
    "p": [],
    "date": "2026-12-08"
@@ -58,6 +210,39 @@
     "財政"
    ],
    "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "トランプ氏「真珠湾」発言に木原官房長官「日米同盟をさらなる高みに」 攻撃から85年「平和国家としての歩み変わらない」",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03aWpEOEpCVHU3MmdidENJdTNDcDVKTElPbHp3QWdWRjI2VF9ZY1k0UGhhMnF1bTdlNUthd2tBRkpXbnZwMWtnZkRnYWFMeXJjRzFWajBWQ3BFRW90a180cmZWRVNiQmlxZ2NEdm9xYjBZRU9lemhiVVJYcUZ0cnM?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "【27年の社会保障】第3号被保険者の制度改革が焦点に、減免制度と厚生年金適用拡大「セットで負担増」が着地点",
+   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oQVRMd0t2cW5UdzYwb0dXTkJ3cXRlSlVvS1JmdTdDZ0taVFBfSC1oV1ZlbDlIXzJZcTRwVGx1TmVMalBHQVRqcmNPRjk?oc=5",
+   "s": "ダイヤモンド・オンライン",
+   "d": [
+    "社会保障"
+   ],
+   "p": [],
+   "date": "2026-12-08"
+  },
+  {
+   "t": "“増税は最後” 維新・藤田共同代表、防衛費財源めぐり「まずは歳出改革で財源確保」と強調",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWi1YWnpKMk1MLUNnTnpUcmczb3dKeWVPbXFvZ2kwaXFHSzNHdHdXSjhBSkhZRnp3UGJ6dmNNS3hJTGpHaUJqLS14UUVKbU1pUW1vRGtERnl6VmtjWlFXUjZ4VU5Lc1U2RG5fcXdR?oc=5",
+   "s": "au Webポータル",
+   "d": [
+    "財政",
+    "外交・安保"
+   ],
+   "p": [
+    "ishin"
+   ],
    "date": "2026-12-08"
   },
   {
@@ -126,6 +311,16 @@
    "s": "TBS NEWS DIG",
    "d": [
     "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-07"
+  },
+  {
+   "t": "日本の防衛費増額期待 「利害に見合った負担を」 米国防長官（時事通信）",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NT1RnTy1XX0gtczZzTjVPa09LbGwwdVFVT1B0WEJHMTVzSVdPaEZUTHZLN1JwbEM3UlZqUWpXT1BMTWZlM3h1c3AzMnRHcXJwU1pDemE1RjBKNTAtWHNxc1hWaEF4UFlSQVJOd1Y2ZW1qTUhhaHlGeVlFNlVJRDg?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "外交・安保"
    ],
    "p": [],
    "date": "2026-12-07"
@@ -204,9 +399,51 @@
    "date": "2026-12-07"
   },
   {
+   "t": "【速報】消費税減税の財源に「外為特会の剰余金」活用 高市総理が表明",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0TlBmLW5zTE9LLTlvNURDZ1AyTVJtVHVFRVZQMEkxd25FSnp4VmhMOVA0VnhzX2tEMEdZNDNjeWlISlV6alV4Q21MRmtJNXlsbGlNTEN3RQ?oc=5",
+   "s": "TBS NEWS DIG",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-07"
+  },
+  {
    "t": "【独自】消費減税法案、参院でも反対へ 与党譲歩「不十分」 公明最終調整（時事通信）",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1TXlBd18xSXQ2RFNVTmZzVDFvMW8wcEh0MmhGN0htYlBIWkJiUktHbEpSM0o3a01MU3RTcHRiTnZqNWxfYTBWZWhxbi1VdHJETjBVNFpjRFhqblUzY2hvT2FFQmh3U1RIdTh5TVBZdTRWaFkxdUxBdFVYSTlNd3M?oc=5",
    "s": "Yahoo!ニュース",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-07"
+  },
+  {
+   "t": "【参院消費税特委】石橋議員が政府案の課題をただし、熊谷議員が「生活どまんなか給付金」の意義を説明",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OajZGRXZYYWhadmQxcnhfVDZWVTIySFJLYllQQlpvZmZSUDluN0lTLW9HTzByd1JDM2JNR3J6RjhRSEpkaDhFclVXREpFaTZm?oc=5",
+   "s": "立憲民主党",
+   "d": [
+    "財政"
+   ],
+   "p": [
+    "rikken"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "t": "【単独インタビュー】自民・森山裕前幹事長、消費税減税に苦言 「財源なき減税はあってはならない」",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DT3FfVTJvVmplYlZ3aXNhcmFtbUNTM0E0Z3o2Mk1mNFpfZGhMZm5yNEVObjcxMW9kRUFibWMyMkUxRjlJSlhFRkh5dW5qbVB2YUZnR1hn?oc=5",
+   "s": "西日本新聞me",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-07"
+  },
+  {
+   "t": "2029年度以降に1人最大10万円程度 子ども加算1人4万円程度…食料品の消費税減税にあわせた支援金で 高市総理が詳細明らかに",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02cmphX3B2cFU5d2lxRjR4a18tZldod2c5bkJiaWJvbEszb3I2emJBQ1RNX1RZRnF1enhnZ3ZNa2hUQ016M2U0SjdzQ1hNNzRZZFFUVUYyWQ?oc=5",
+   "s": "TBS NEWS DIG",
    "d": [
     "財政"
    ],
@@ -224,6 +461,18 @@
    "date": "2026-12-07"
   },
   {
+   "t": "自民の小林政調会長、減税前の食品値上げ「自然」 野党は効果疑問視：時事ドットコム",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JY2IwSWJYTjJvM3dfTy1fSkZhREljeUhiNFBrcndoWGMzWmN2LVRWcW9pTXl2c20yTW1DMldhSGZUbkdDUWFRelpsSUpuRFlQV1o1b2F0alkzM2xOY3JoVEY0WQ?oc=5",
+   "s": "時事ドットコム",
+   "d": [
+    "財政"
+   ],
+   "p": [
+    "jimin"
+   ],
+   "date": "2026-12-06"
+  },
+  {
    "t": "米国防長官が防衛費増額に期待感 安保3文書の改定前に日本に「責任を果たすように」",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KX1R0eEhLQmdjLW9OcWZuWHVya1oyVXpZelRxZmN2bHJ1ZjhvbkhuUEkyNmRGSkZHOVNZTDJxeVpnQXRhMDNvb255NEdwY3RwNHpmQ2JSSmdOQjdiejVQSjltdVlGQ3FZLVRYWGdiMlRCUy1rcnVLNFhR?oc=5",
    "s": "テレ朝NEWS",
@@ -237,6 +486,16 @@
    "t": "米国防長官、日本の防衛費「見合う負担を」 3文書改定前に増額要求",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVWmlKZ0xmQ2k0VVBwM3hMZV8wVzZIYTM0aE9JSUF6Zy1qZkV1cjM0UFM3Y0gzSG00TUZfM094dkhISE44VXptclVBT3BsSjI5OTBIQk1mN3NSUWNTVGtyNVVOS2hzLU0?oc=5",
    "s": "朝日新聞",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-06"
+  },
+  {
+   "t": "米ヘグセス国防長官“日本は当事国として防衛費増額を” | NHKニュース | アメリカ、安全保障、安全保障関連3文書",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldUN3Z21ES09IanZDczZIQVIwN191bGZiVG8zR2FHN3BzUUEyazdxZFktdXFWWkFqam9HM2ZzUk53VUxTUmZjNVhEMXZPV2ZvSnNjRzZsNm5KOFdpeUJn?oc=5",
+   "s": "NHKニュース",
    "d": [
     "外交・安保"
    ],
@@ -324,6 +583,16 @@
    "date": "2026-12-06"
   },
   {
+   "t": "アメリカのヘグセス国防長官 日本の防衛費増額に期待",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRUWYzemhHeVpwc1M4aTZzQ3gzcXdUNU5mSW14U19rR0IzZmlCRkE1RXhWemtVaUZIZzhOMHhSbkdZTWRNZDZzVmhWSVBOV2RMYVh5TFc1ekIwaWtFWFMzWVdJVUFLU0FkMWhlUVpn?oc=5",
+   "s": "au Webポータル",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-06"
+  },
+  {
    "t": "【独自】米、日本の防衛費規模に不満伝達 11月非公開会合で",
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzODdoQUZiQzZhY1lTbGFuWExCVG03LWp0M2piSTltNkJqN3BzR3ViVUJQWlBqZEdYSHN2Tng3OGZHUWpPMWZjZnlaekJadkVS?oc=5",
    "s": "Yahoo!ニュース",
@@ -369,6 +638,16 @@
    "s": "日テレNEWS NNN",
    "d": [
     "財政"
+   ],
+   "p": [],
+   "date": "2026-12-05"
+  },
+  {
+   "t": "米長官、日本の防衛費増額期待 安保文書改定前に、米関連会合で",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIaU1xVlNLWHlrWWU4QWw5VXMxRnJ0YVZtOXphb1FzckxHYnRUNDE5eDVYb21HcnhmYTVMdHFRSE0xdU92TzVJVFVKZ0IwQQ?oc=5",
+   "s": "NEWSjp",
+   "d": [
+    "外交・安保"
    ],
    "p": [],
    "date": "2026-12-05"
@@ -20103,6 +20382,17 @@
    "s": "ロイター",
    "d": [
     "財政"
+   ],
+   "p": [],
+   "date": "2026-07-22"
+  },
+  {
+   "t": "国内投資「てこ入れ徹底」なぜ？消えた“財政健全化” 高市政権初『骨太の方針』決定",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kY1lfQ080UG44MkloS3FZMVVSZVVXa3VHSWNESnFILVV4cllxN0p3NmVWcXloWmxjNkgxUFBGeUNhM2J6WGMzQXdsWHZIdG5lcFpwRXE5aWxPMDJzUWJkNDRMaXlCeUV1OFBkNFZGM0MwLUk?oc=5",
+   "s": "テレ朝NEWS",
+   "d": [
+    "財政",
+    "経済・産業"
    ],
    "p": [],
    "date": "2026-07-22"
