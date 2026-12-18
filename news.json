@@ -1,26 +1,368 @@
 {
- "updated": "2026-12-17 01:46",
- "updated_utc": "2026-12-17T01:46:04Z",
+ "updated": "2026-12-18 00:19",
+ "updated_utc": "2026-12-18T00:19:37Z",
  "topics": {
-  "0": [],
-  "1": [],
-  "2": [],
-  "3": [],
-  "4": [],
-  "5": [],
-  "6": [],
-  "7": [],
-  "8": [],
-  "9": []
+  "0": [
+   {
+    "t": "〈社説〉消費税減税法が成立 懸念置き去りで喜べぬ",
+    "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWcURuaV9hU05PNm1NRHc4VEJxVFZ3M3h6b29IRXk5Rnp4MVQ0X0NZZ01kQndJNkRPZEgxcFBxNTEwUjFhdnN6eEoydW4tOEM4X1h3?oc=5",
+    "s": "東京新聞",
+    "pub": "2026-12-14"
+   },
+   {
+    "t": "消費税減税法採決を棄権した小渕優子氏「政治家として譲れない」…減税に改めて疑問呈す",
+    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lZno1bnVUdUp0cHBtNWhDVUhUcnBZR2RzSEt3Rm9lVnlFalh5T0RkM3ZyUFpBR0x4UXRPb2xxQjRSRTF1X1ZQakZkQWhweVo5bmM1S0p5MXMtU0N0d25oUzM4QjAyUQ?oc=5",
+    "s": "読売新聞",
+    "pub": "2026-12-17"
+   },
+   {
+    "t": "【消費税減税】早くも飲食料品に“駆け込み値上げ”の動き 減税後は値上げしにくくなる状況見込む 外食業界はテイクアウトなどに注力（読売テレビ）",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PdWdaUmpZSjZPQldUSXc2eTZmbDJZcElKYUNHOUwyMzhXT1FZUnc4d0U4R21xVUtzTE8tWjJmUlgyR2ZkUGtnSEN1VktkZExhTjhja1Ffd2xlVHNlejBjUUVqbkRZYkhBM0FFMlFUMU83MDVFQU9TTHpPU3VFczg?oc=5",
+    "s": "Yahoo!ニュース",
+    "pub": "2026-12-17"
+   }
+  ],
+  "1": [
+   {
+    "t": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNc1hnUUpTZkJDam9waGh6ZmJwcXFZWTBvN00wS2REd1oxaXozZV9QR3ZUTFFvNFc4aUQ4X2w1NFBhZTEyYVhXN0Y3bHhtT3F6NUhoOHBLOUpmdUV0VTE0UWlDWUpOR0N3azBBUlBTcEdwelduWmtuQjlzcnUzYms?oc=5",
+    "s": "Yahoo!ニュース",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "防衛費増額、追加財源の詳細示す 5年間で16兆円程度を確保へ",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBeG9tLW1mYkMtejJmbGtqYkc4elQzWGFGamhSdFdONWtYVHNaZS1rN1ByVU5HRmVNQlVpT3FyS2x5WE5qLV83U0d2WGtIenlaM053aEV1ckxGMUdJSlgtU2ZYeVdiOUlQ?oc=5",
+    "s": "毎日新聞",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "防衛費増額 追加財源の内訳が明らかに 政府 16兆円程度を予算改革や税収増などで確保",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HWWJ5NE9uNFF4RFJ5X3R4RmxDN0k4MEhSWnJvNU15NXFwa3pmM1hoTjJnOE1pQnFvcUFDb05SU0dteE4tS0hXMFBVSXhOT3ZhTEQzQXBTRFE4aUJFLW9oUTRlV1d5X3BNelZqUndodDJsdw?oc=5",
+    "s": "テレ朝NEWS",
+    "pub": "2026-12-15"
+   }
+  ],
+  "2": [
+   {
+    "t": "あとがきたちよみ 『ドキュメント年金改革――2025年制度改正はどこへ向かうのか』",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EN3V1MkM3Ulhic25rZG0yclotY0tvaTlnVGVyanA4UHltUVZ5ZFByeHRGUXR3QmpaN2gzT1phRWdRUlhlYnFvSTV4NWxHUDZzTUdHam5WRWo2RWlTTDQ5aFVENzBtbWRVLVVwNlBld2p0MGZi?oc=5",
+    "s": "けいそうビブリオフィル",
+    "pub": "2026-11-25"
+   },
+   {
+    "t": "【27年の社会保障】第3号被保険者の制度改革が焦点に、減免制度と厚生年金適用拡大「セットで負担増」が着地点",
+    "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oQVRMd0t2cW5UdzYwb0dXTkJ3cXRlSlVvS1JmdTdDZ0taVFBfSC1oV1ZlbDlIXzJZcTRwVGx1TmVMalBHQVRqcmNPRjk?oc=5",
+    "s": "ダイヤモンド・オンライン",
+    "pub": "2026-12-09"
+   },
+   {
+    "t": "年金制度は本当に公平か…「不公平」と言われる３号年金の見直し議論が開始… でも廃止は難しい？取材して分かった実情",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cGhJQmhvWlAyaHZYdzRWbW1Ldm1HS093N3dnbnFaVGx0cE56OEFCUVNnYnlZNGpmSU8taGhTbjJpWENvNlU0OVNUeUtYZnl6MEZZSWN0N0E2b3VYRFZwVzJ1ai1PZEU?oc=5",
+    "s": "山陽新聞",
+    "pub": "2026-12-10"
+   }
+  ],
+  "3": [
+   {
+    "t": "[インフォパック] 日本の鉄鋼産業の脱炭素化政策：現状と展望",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MnBHUlVXNWpiRENlRkpDS1E1TXpPRXMxS1FkOHVBdGdWYkdUVlNyczdwNHVvUVVtR3lwSXJUM2hqNUtGcjVTSWc2XzFNdl9vVzhYYXBtV0w5V015MjhwMUxDUl93NnMwX0daWA?oc=5",
+    "s": "自然エネルギー財団",
+    "pub": "2026-09-16"
+   },
+   {
+    "t": "原発と再生エネルギーを最大活用、脱炭素へＧＸ加速…エネルギー多角化へ政策パッケージ案",
+    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xOGZMRE54V1hVVzdSZkJYWTZIRTBiaEdaQXpkTXJKZ2x2YTg0WG5RUFltSW5aWHFLRkwzTV9QM2R3V01oalJSVHJrdElpRFlDbk00My1jdUJYY05LRTVCX2JfTEwzUQ?oc=5",
+    "s": "読売新聞",
+    "pub": "2026-08-26"
+   },
+   {
+    "t": "【専門家解説】日本が描く脱炭素戦略の実像は？「GX」と「第7次エネルギー基本計画」を読み解く",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbGtkb1pIdmxIVzJzNHhDNnRkY012UjNtbGZ0R0llZkd2a19zMVV5R3NhQnZQM1Q4WXZXcEdpUndubzdEcWtNdFBRWEZ5OV9XSmNRU1VlbENZUW9qVUtRQkdUSjZybi0yODlfVW1kOFFMb2tTd2NVNXpaOHZaVU5NdWh5T1ZTX3AwU1NNWGZfczRCM3U3a2c?oc=5",
+    "s": "Greenpeace",
+    "pub": "2026-06-26"
+   }
+  ],
+  "4": [
+   {
+    "t": "【改憲論議】期限ありきで進めるな 緊急事態条項に懸念",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWFl0VTUzZk95UjZFWTYyNmhDU3FQQ0VPQXM3SWtLc2NuMVlzeG8xZFBEdEVUdjcwQ2U2QkhacGlHWjk0eUUxTy1YbU1yTzZCbFE?oc=5",
+    "s": "山陽新聞",
+    "pub": "2026-12-12"
+   },
+   {
+    "t": "【やさしく解説】９条に緊急事態条項、憲法改正の主要な論点とは？与野党の立場は？（後編）",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MU1BESEdqLW5vd1BnUlRiVHpjcTBMczNGNTlPcXJmamw3RUlIc3lGZjd4OHVFXzdoUHdFWlh0WWVPYkFQWXlvNDdma292TmF6UmZwenhyUS04T1ZQX08yMlB0akZQWG5QZ1YtUjg5WV80QWxtNkE?oc=5",
+    "s": "時事ドットコム",
+    "pub": "2026-11-02"
+   },
+   {
+    "t": "「傘寿」迎える日本国憲法 緊急事態条項に壁、9条論が再燃",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBha3ozOEtnUmZhX1JoRHBuaUlxNVg3YlZTQXJzbk9BSGhRem9wWlR4dE9wT0c0Vkk2cmJ3TnRlVVF4T1BaYnQ5YkVsT3BpS0t6SWxteHlQSG53N3dQS2hoMzE4T2hJblRnMzdSOQ?oc=5",
+    "s": "日本経済新聞",
+    "pub": "2026-10-16"
+   }
+  ],
+  "5": [
+   {
+    "t": "緩められる財政健全化目標と財政規律（NRI研究員の時事解説）",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rYlB3aDBSdjQxdngtLTYwS0dfd2dEaER4R3EwTmRYZ3NzdE1HQTNHOVV5c3laVUpWUUFyMlRoQzgyMnBnRExwOXpMRXpvQWJNdW5wakNDc0JpQnNHVmJqdGYxZld4N0hSX1c3NHlBM0I3cHB0MVhWR3lSVHM5T28?oc=5",
+    "s": "Yahoo!ニュース",
+    "pub": "2026-07-03"
+   },
+   {
+    "t": "財政「健全化」の文言消える 高市政権初の「骨太の方針」原案 [予算・税制][高市早苗首相 自民党総裁]",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlYXlDZGM3aXFFeHNrU2t3R1owMHl3VzRzVUVZa2Y5RzAyeVJWZlFxRkI5LS16cGhtYVYtM1lhMk44VzBEZS1ReHFJMEdJcld0T0RCVUlTMWJ5Y3pzUVlDSFZJNnFCbUU?oc=5",
+    "s": "朝日新聞",
+    "pub": "2026-06-30"
+   },
+   {
+    "t": "高市政権が初の「骨太」決定、財政健全化目標を転換―370兆円投資で「積極財政元年」へ",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jcVRDUWhjVnpacFFBSzFXS3NkMlgtLXYxTFBtQjZUZVJKWXVzblN0Q3hXMGxvcG8wOEppVE1YUXBVTlljNFVXemczSXN5cmM0TWpBU1lGVlhpei1SUWM5UTNZYUk0ejBpby04NGNTQWVHUTdv?oc=5",
+    "s": "BigGo ファイナンス",
+    "pub": "2026-07-21"
+   }
+  ],
+  "6": [
+   {
+    "t": "日米首脳「揺るがぬ同盟」確認 高市氏、安保戦略改定を伝達―道新記者釈放へ協力要請",
+    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWmt6dDhUbG50czlkbjdFRmRZaFlRbmU4Z0p5LUxYUzVFU0JlbkJPVDV6WW5nN0k0WlIxZzg2R2JNY0dWVUJyQThpX0NnMnpXeHpub2Z3dkJaMW5QUW16dU1BMA?oc=5",
+    "s": "時事ドットコム",
+    "pub": "2026-12-16"
+   },
+   {
+    "t": "米軍の海外撤退示唆と日本への防衛費増額要求、日米の報道の温度差が映し出す同盟のもう一つの非対称性 日本の安全保障を左右する米国の国内政治と軍事資源の配分、対日政策だけでは見えない同盟の構造(1/7)",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14V1FKWkhsMUpkby1MWGh6TmN5cDZhT281WG01dnh6VWhSWmpMQS1FMDc2NUZFU0ZULWV2ZnRzVHU1SlAwUFpvWUxES2JBXzFqMXRuUmJn?oc=5",
+    "s": "JBpress",
+    "pub": "2026-12-12"
+   },
+   {
+    "t": "日米、経済安保で対中連携 同盟の抑止力強化確認",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqNV93RlBHZ0VEMkIzV2NZclFMV0R3M0NCTGxHZHlhVWNjN2pDSTF3VTljVEZrSDl5Q1V5Y2RPelRqZXU4WkIxYTJIRVRwQnFkcHV5WngtLWh4SFppWGExdEtaRVRDX196dUMzVFVEd0pOa2dFRTNVWg?oc=5",
+    "s": "山陽新聞",
+    "pub": "2026-12-11"
+   }
+  ],
+  "7": [
+   {
+    "t": "泊原発3号機の再稼働 北海道電力が最終の使用前検査を来年2月開始 [北海道]",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56ZDdndk00YTdyTGwxMF83NmhYQjlaQ3piNzdVYkVkclpXZ2xkbW5yR1JHR0FzekxDc28ybEdWclh3WXpZNk9UamR0TTY3dTMxUGFLakNfQ25ETk83WkpRQlo4Yk1ZMnM?oc=5",
+    "s": "朝日新聞",
+    "pub": "2026-12-17"
+   },
+   {
+    "t": "泊原発再稼働は変わらず「来年のできるだけ早期」不十分だった防火設備 原子力規制の審査で概ね了承",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VjZVU1lxMHFQVV9LYkVEdFczdkx0a0dOMjI4dGoxS0hTc2EtQjF4UzNiVE1RRkRycU1VakIzRWt0QUxpcnFkaEZsVG5lSXI4RkFGc1FST1Qzdw?oc=5",
+    "s": "HTB 北海道テレビ",
+    "pub": "2026-12-17"
+   },
+   {
+    "t": "北海道電力の泊原発、審査会合終了へ 再稼働時期が焦点",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10MGxtQ1NGanc2UWZpdkktLTJ2c3lvQTZIVzc5eHpad0I3WV9rbDNJX0tnVDc3amN4Q2V6R1picmVYeU5URkJ3WTdDdTJfUWRTMWRtdDF5MXc3ekRGNHZrYk96V0hCVkoxZG9heQ?oc=5",
+    "s": "日本経済新聞",
+    "pub": "2026-12-17"
+   }
+  ],
+  "8": [
+   {
+    "t": "岐路に立つ外国人共生 後れる支援、高市政権下で進む受け入れ厳格化",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzV29hRDRVOHFWNHN2MklVNjVUaVRuZnJpOUtIc1VXY1d0M3ZJMVBQSWtHRUptSW1lTDdTNGNIVGhqZkE2Z3NXcGd5M3RwM183SHY1VnRUelZXVlNMWTVlMzN5ZV9ROHFWQnV0RQ?oc=5",
+    "s": "日本経済新聞",
+    "pub": "2026-12-10"
+   },
+   {
+    "t": "〈インタビュー〉 外国人住民1000万人と築く多文化共生社会への方途 関西国際大学客員教授 毛受敏浩（「第三文明」12月号から）",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HTmU5bF9mOFUxeHZ3Smh5N05MVUpKdnVVQ0REVWZsS3BQd1lHMVlIOHhpSkU1MG5jVXNpbWFYSE9nWG0xczduTk5hOWhtSk9MeVJMY2VOc1hFZklqYVRjcUVBazRwd2RKeUhYU2ZzZHV2SmNCY1FQcA?oc=5",
+    "s": "聖教新聞",
+    "pub": "2026-12-13"
+   },
+   {
+    "t": "【特集】漢字で振り返る2026―「厳」",
+    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTMHd0bGl1cVE4VzlrRkpzSmo3M2hGbE1iV01wUVNDV1FraXgwM3pKM0FwR2Z0NGJwZzJtS2cxSzF0OFdRNDk1MVkwLXNYUlJNZExjTXctVzhmRFNUQWpn?oc=5",
+    "s": "東京財団",
+    "pub": "2026-12-14"
+   }
+  ],
+  "9": [
+   {
+    "t": "幼児教育・保育の無償化について",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZF8wbkN4T2tXdndjOGNkNXd1dmh1ZjJIRUd4NUlnZkFVLTdDZV90eVlhQzdvM3FweFFHT2syVE5rc3BHRk5rc0RCdk53dEJ4LXplRHoxV3dfZmFwbEVZc3gyVldPamRsQnJPYTlkRDRtdWJHTmVONmJpcHZXRzljSzR0SFNtQzhjWnc?oc=5",
+    "s": "宮古市 ホームページ",
+    "pub": "2026-11-25"
+   },
+   {
+    "t": "令和9年度 幼児教育・保育無償化",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFZ4c3pDcW1xb3JZOVhEZzlGbXdpNUx4SHNoNXZSNmU3bmJ1ekNwOWhXSzlTdmNOdFgtcGUyNzMzMHh0bnlZV1VGOG9fVmw2YkkxdzNvN0h5U1pUbDRkUnRseWhJLS05YVNBNnRSWG1aNUd6ckE3RV9OZEJWdVBHVDBXRkJreHR5dTdMUF81bG9qRWU0SEg4?oc=5",
+    "s": "八戸市",
+    "pub": "2026-12-08"
+   },
+   {
+    "t": "子育て世帯の75.2%が教育費は高いと回答→期待する支援は「学費や医療費の無償化」が最多という結果に（LIMO）",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXRtd2NVZzh4UU1aa1doRndwNER3dWkyWENpdWlwWm4zZzNrNzVIMkh2eUZkbG54THMtWjlxZWNuWVh1UFZHY2FsWmxBTFVMSFlBUXlPTUZ6cDBORVlhaWhEUUZCMnIyOElJTXF0YlBwRUtzVloxWVV5ME9FQVRvYTBmVGRObG9K?oc=5",
+    "s": "Yahoo!ニュース",
+    "pub": "2026-12-16"
+   }
+  ]
  },
  "parties": {
-  "jimin": [],
-  "rikken": [],
-  "ishin": [],
-  "kokumin": [],
-  "komei": [],
-  "kyosan": [],
-  "reiwa": [],
-  "sansei": []
+  "jimin": [
+   {
+    "t": "オンチェーン金融の実証から実装へ次世代AI・オンチェーン金融構想PTが第2次提言取りまとめ | 政策 | ニュース",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4R2RJNlV5WWtONHlDYlBOb05pMVc2YmQ2WVRzeDlXUHpxd2oyWEw5bU0wNW1iV0Q2a0JxZmtGQlp5N0ROTnBRT29Bb3ltNmdGSXRya3RYRQ?oc=5",
+    "s": "自由民主党",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "高市首相のために急ごしらえの提言、「目玉」を否定 「丸投げ」の末",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyZWJRcUZuRnpHWUVmV3lZTnJDT2lOdy1ZaVYwMG1xWktIN1Ryc3AwN1A2WTk3aFhUcjE2eDdjU3ZubTRoeG9rSjVsYXBSc3VGOHg4c3ZFaVVoX2wyeWNMLU5PUTc1RDA?oc=5",
+    "s": "朝日新聞",
+    "pub": "2026-12-14"
+   },
+   {
+    "t": "下地・自民の政策合意を具体化 無所属の会、知事に実現要請",
+    "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FcVZ0RzBwazNLUGZpSm1ySWRJZ3RYWnM0bEc5WC1KSEtMQU9hSm5UMU5YTHdUM08xa282TmhHVDZDMURvdTZMYTBkUjR4YlFpR1cwZEVCWDk?oc=5",
+    "s": "沖縄八重山日報",
+    "pub": "2026-12-14"
+   }
+  ],
+  "rikken": [
+   {
+    "t": "【沖縄】超党派県議団から「沖縄振興予算の確保および関連施策に関する要請」受ける",
+    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlQUQtMXE5Q3dlV1otc3Faak1hTkhXM2djbjI5TzU0V3VQMmxINnhqcGh4cGRTM0hvNVotYXpIbU5GakVsdTNPT2VvOF9KTUZO?oc=5",
+    "s": "立憲民主党",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "＜主張＞立民と民改の協議 基本政策を蔑ろにするな",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rN2gzZ3ZqQV9VckptaEVnY0tzdmF6NmYwSmhuSzk5QXRDdFotMlprQkRGbVZJaEVNX3d3Y0RDWjIxcjZRUG9ZRmJNd3Z0UUFJdEZ5WHlSRXBYamtDTWpzem1yaWlRemJGRGFFdGdSTk91NUVnM2c?oc=5",
+    "s": "産経ニュース",
+    "pub": "2026-12-16"
+   },
+   {
+    "t": "会派継続、政策堅持が「必要条件」 公明党の岡本代表、立民再結集けん制",
+    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZZUpFX1JSSDl0QjhKUGpyUjlUeXMySEFIRlRqOEZiaE93X3lOdF9WX2tfcUpQQnpNWllxQmlmRzhpblZrMVhkTXliYlJxQ3QxZncxOXQ0YVJ4SVhLRklWOVpDbw?oc=5",
+    "s": "時事ドットコム",
+    "pub": "2026-12-15"
+   }
+  ],
+  "ishin": [
+   {
+    "t": "非核三原則 ”堅持” 政府案に維新が反発（テレビ朝日系（ANN））",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uQ1NjcVEyWGJCN005djZPMGVLTFdmYUdxYkVKSU1lWlVRLXBoUHQwYy12MFh4VUxhdUhhSkwtNDUzRk8wQTM5QmdKNUxvYjVlWTZ6SDM5VnY3RTk3M0VydTBtRWgyU3M3VTJ2d0duSThpd3A3WTF3bHFlSkZ3OTA?oc=5",
+    "s": "Yahoo!ニュース",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "安保3文書与党協議 維新 非核三原則“政府案は認められず”",
+    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xT0dyNTQ5UWlsMkRna0RlNG5iNjVxai1SdkVZYUR6Wjg2ZVBkcFBESDhocWIyR1NpVE1XcjF3U2FmbzZJWGZ3bzhvVDNmcXhta3dkSk4tUUszMmdkOEdF?oc=5",
+    "s": "NHKニュース",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "【開催レポート】木原誠二 衆議院議員×松江英夫 経済同友会",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTbXpXWHh1R0VRZFF0MU82Vk5tZ1dKRHJmWFpUNmI1VXlObWpTdmlvbGFNREtCU1V1czdkbFMxbVRQQWMxQnFWVUxZSUVWRGpJYU5aRm9xeEt3aDN5Y0ViVnZCVGNncTUwUi1TdWtXY0M3bWpIa2NRM2cxZw?oc=5",
+    "s": "ニコニコニュース",
+    "pub": "2026-12-17"
+   }
+  ],
+  "kokumin": [
+   {
+    "t": "【企業団体】全日本海員組合から海運・船員の政策諸課題に関する要請を受け、意見交換",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wQWd0NkFpY1dDZ1Y4bDdTbHBQakNaV2hYeUtwQTg3aUV5d25xNm9sQlQ0VEdmeXB4djR2U0tZUWljN0pjSkNZa01xRHBDMkhCWEZyWFdDVS1lZ28?oc=5",
+    "s": "新・国民民主党",
+    "pub": "2026-12-17"
+   },
+   {
+    "t": "国民民主党 代表定例会見（2026年12月15日） | 新・国民民主党 - つくろう、新しい答え。",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wWVFQTmJxelc2UUl4ODhYbHlOVWxBRDlKWXZ1bEx5MVZpeEtyMjVYYVBiS082VDJBbktKRVFZTFpWT0tWb1RIcmNwVnFPblM1bndEVVRXV0NoS1E?oc=5",
+    "s": "新・国民民主党",
+    "pub": "2026-12-16"
+   },
+   {
+    "t": "【長野】「政治の責任は国民の懐を豊かにすること」玉木代表が長野市で街頭演説",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tajBsN09ZWktTMTNZMVhfcGZITmdIT25pbVZ1RWtoSkcyQTdOdXRxMzNaLU1RcUFrSlgxWDc4Y1VCNk1sVmludWNPS1FveGxVaWpDWkloWjg4Z0k?oc=5",
+    "s": "新・国民民主党",
+    "pub": "2026-12-14"
+   }
+  ],
+  "komei": [
+   {
+    "t": "会派継続、政策堅持が「必要条件」 公明党の岡本代表、立民再結集けん制",
+    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZZUpFX1JSSDl0QjhKUGpyUjlUeXMySEFIRlRqOEZiaE93X3lOdF9WX2tfcUpQQnpNWllxQmlmRzhpblZrMVhkTXliYlJxQ3QxZncxOXQ0YVJ4SVhLRklWOVpDbw?oc=5",
+    "s": "時事ドットコム",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "【速報】神戸市が全国1位 共働き子育てしやすい街 【神戸市北区】公明党神戸市北区政策委員 西田なおみ",
+    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyNjFpNWlsaDJ3VzVVRXZkSndsLTN2TVlQWFo5QW9fd214emFKUVhLX29BYTVmaG1sQjZEMkN2LXhPenFTa0tCdUMyUFNTcTBTZV85ZFJXaFhDc3BaSmpB?oc=5",
+    "s": "選挙ドットコム",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "会派継続、政策堅持が「必要条件」（時事通信）",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xbXJtQmJHM2pWV3BFQmdJQ0VBTTdTWTZGNWNQeDlkMXA3a3RjTDk3OGhCSFJkd3c1a3RZSm1wNGNseURmRkVIMk9Jd2FpYXdQNE1KT3JmQTkxVlhJemVfVjBsV1RzTVpRMkFTcE1iS2ZhNUhYb3hiV0cyTEpoOEE?oc=5",
+    "s": "Yahoo!ニュース",
+    "pub": "2026-12-15"
+   }
+  ],
+  "kyosan": [
+   {
+    "t": "開発より暮らし・防災/山添政策委員長が兵庫で訴え/神戸・尼崎 | しんぶん赤旗",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KbHdIM3M1R2E0eElKMXZiTUtjZWtrVC1JTFhvNDBmaXpvUFhTTVlLWVlKTTZpRV9MOG5WZTBDUjdiZkRtZk5GT29wajVBYVNHVEo3bUVWMTRxMElZZHotd0I5MW9pMWRIZk9ZX0FDOGw0Ykhu?oc=5",
+    "s": "日本共産党",
+    "pub": "2026-12-15"
+   },
+   {
+    "t": "酪農・畜産問題に関する申し入れ",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vZGdPV2dyc3RVRDlYVVczcHJzT3pDYWxUUDVJR3ZjXzZTUlFNQ0I2djlpYW1lWmwzcFV1Y0J6b0VpMV8wUDlyV2VHQ1NnZjVFR3RjM1N3?oc=5",
+    "s": "日本共産党",
+    "pub": "2026-12-14"
+   },
+   {
+    "t": "共産党の新しいポスターできました 積極的に活用を！",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qb0d0MjRCLVBDTlBsRlZmNWVQckxsZXhKTlV1ckpHSUNzZ2E4X0pGaGFXUXUzRnJNN3V6SGl0aDhHRFpFaXpYTmx2Z05scGpTdkJ1RE91RWRBYVlkMzJvSEZocXVTbEtsVnUwNkxHQnRWQk54?oc=5",
+    "s": "日本共産党",
+    "pub": "2026-12-11"
+   }
+  ],
+  "reiwa": [
+   {
+    "t": "いのちの党・奥田芙美代氏が離党届「れいわ時代からの政策変質」を理由に",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BVHM2UGZRVVRKckNMUEUzd0M3TmFiejVkdUFiM0xGaDlEUFlOSnVnM25tT184cV80dGlMOFdIdmtBeWNEVk50Q1dMaU92MFUzSGROQlF3WHNnbkpDS1BqZjJncUt3NjU0cHo1dW53YzIzcWlaTXc?oc=5",
+    "s": "産経ニュース",
+    "pub": "2026-12-17"
+   },
+   {
+    "t": "いのち奥田参院議員が離党届：時事ドットコム",
+    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LNW41V0hyRkt4X1FhTUlwdzRlSjZwUHNXT0tRcU1ydTZOVEgyUE1tMmdRUzJLTTNXUWx2Wml3WGlPTkFXZWZPc1VMdHQ2LWhkTTlBeFRERzhSODhQdDRIVG0tcw?oc=5",
+    "s": "時事ドットコム",
+    "pub": "2026-12-17"
+   },
+   {
+    "t": "れいわ新選組が押した減税ポピュリズムのドミノ 財源なき政策の限界",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52TElMUUhnNV9RUzN4SVpFWWUzak9KSy15ZWZJWTl3WnFJVWZ5UDVLcWxOM3cyQjNKcGowemZ5U1V6c09QTHFOcmhUVjhCVkpRempOS1JpSkhGTU82a1BtQ2V1NkhGWjVhVG9qQQ?oc=5",
+    "s": "日本経済新聞",
+    "pub": "2026-07-22"
+   }
+  ],
+  "sansei": [
+   {
+    "t": "参政党が茨城県議選で2議席獲得 県の外国人政策を批判 [茨城県]",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nNWVVeUVUbDFId3ZaekJfdDZaaUZxVEtKdTRvYUFJTGxLcUdSOUlqZno3LVc4Zjl0U2NNOXJWdlBUY2xrSmhYQ2pYTlNpRncxdzhseU9QMU1vci1hZnRSMFZYczFfQkk?oc=5",
+    "s": "朝日新聞",
+    "pub": "2026-12-13"
+   },
+   {
+    "t": "１２月１３日 選挙スタート！【十和田市議選】 りくた秀之",
+    "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NdHBDSDlSNGF5dXMzRWFVa2c0OXpSU3ZEQXZVT0JkSy1YOHNtay1WOUNrX19oLW9HOW5tV19Yd0hRQk53QU9j?oc=5",
+    "s": "参政党",
+    "pub": "2026-12-13"
+   },
+   {
+    "t": "参政党 来年2月の愛知県知事選に初の候補者擁立の意向 神谷代表「参政党に政策協定できるような政策を地方でも進めてもらう」（2026年11月29日掲載）",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUhzUHV4Vi1pVi1EdnBjN1M1Q2xJdnktQ0paUVBvUUhqaE5jYzlhUFI3WHlqdUZFLUtyNEdPVU9CY1dnZmhDeWJIa0tmMHZ4QkxSaEFzRjJYQkFFNE9ySllkU2pZTDBBYnJpbG94T2RYU25ya1d6OHBEbGdPdm5Jbm1nVVBWcXM?oc=5",
+    "s": "日テレNEWS NNN",
+    "pub": "2026-11-29"
+   }
+  ]
  }
 }
