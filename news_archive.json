@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 00:18",
- "updated_utc": "2026-12-21T00:18:16Z",
+ "updated": "2026-12-22 02:36",
+ "updated_utc": "2026-12-22T02:36:16Z",
  "domains": [
   "財政",
   "外交・安保",
@@ -21,8 +21,104 @@
  },
  "items": [
   {
+   "t": "東電・柏崎刈羽原発で相次ぐ人身事故、死亡も 「休みは週１日か無休」作業員が証言、再稼働やテロ対策で作業規模拡大か…",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzMFZRUHh2Ry0xU1RwSVdQXzRKcGsya3lNZndHMWRjN21GN0J4N1I5SHQyZU5Qckg3Vzd2MmUzQzBOS3BmYzBqaVJDY2E3WDVYODZFY21XWXZxbVJxbjFhVUhBZWUzd2prSkF6LUpiVHg0anV6bHVuX01GeU5lT2c?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "飲食料品の税率を1％とする消費税減税法が臨時国会で成立",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTM3VWRk92eVdWbXltdEk2S1U2RjdRdVVTU2FneGtva3RIakZIVmQ5NndkVWgyYmpxcERQcjhpX0RscHoxQ2Z3VWs3YVoxT0JwN1dDYWNibEhQdEpXOWIyZWZDcGF3UjBkQUQxRFN2eGt5ZzVyOFJMZw?oc=5",
+   "s": "税務研究会",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "米国防総省、3文書改定に「補足声明」 防衛費増額を改めて重視姿勢",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pN3dYQ0hWdmU5Y2NmYzJoVV92NFBLRmt4emtlakE4Zy13NGRoYUh6V1NVSC1ycVhJV3VZZEp0Sm1TNEdFeEJTTlBTbUt1aW9MYW50SzNwSzZET0gxU3ZxeWFwNTRxVzg?oc=5",
+   "s": "朝日新聞",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "国民民主党から政府に自衛隊員のメンタルヘルスケアとシビリアンコントロールの見直し提言「誰かのクビ を取るという話ではなくどう機能させるか」",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ESDJzRnVXSmhhX0dLQ013ejM1eFRxYl9nTEpid3V6SnpueHRSYTNIUFZfWExKMmJUZC1aNlFoUW1PN29vVWFKMmNMTTFMUWhqZ2dkSkxsNlVzUHo0NEVkX0tR?oc=5",
+   "s": "スポーツ報知",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [
+    "kokumin"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "中国政府 日本の防衛費増額を批判「平和と安定を脅かしている」（2026年12月21日掲載）",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0pIbVZ1YUNSR2o4djJXSjNkUEhWZ1dwQkxEN2x4WHRDQThRajBWYjRRUEozQnpNVkFhVWNNTkFyemp4eVpsZzVic2NzMWhRSG90SHA5MTNmT0loMkhjUG5WR1M1WmxUaW9pN1ZtTWhnZWdFSjg4ZUFYb3hvLVEycnhNbEI?oc=5",
+   "s": "日テレNEWS NNN",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "マンガ 食品消費税1%でホントにいいの？ | 参政党 -sanseito-",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzekhXV1praXRHaHY3UkNOalFkcDlFclRScVRGeG9QcjVKVjFIdXo5Ukc5N0x3VHE5UXRPcUV2THRkVXkyNTNnZll1aw?oc=5",
+   "s": "参政党",
+   "d": [
+    "財政"
+   ],
+   "p": [
+    "sansei"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "【申し入れ】「国民民主党 安全保障政策 2026 」を内閣官房長官へ申し入れ | 新・国民民主党 - つくろう、新しい答え。",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GNkkxWGE1T3pUQWVpajdldC0zN0pwSWJfQzJvLTFLYTJpRXBTSlBzZ1B6enpIMFQ0U2JfUm0ybHBvcGdPV2dKazhmLUc3NnNMdENQX1dOeW12U2c?oc=5",
+   "s": "新・国民民主党",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [
+    "kokumin"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "「JERAと東芝株を売れ」株主の不満噴出でも中部電力が売却を拒否する理由…減損3000億円計上、浜岡原発の審査凍結案で遠のく再稼働",
+   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56c2JCZl9sQm9qSDNqY0UyYWZGMlluVEdYUUZkRVg1WFZDbzYtWmVoOUxQOVZYYjYtblk5ZFFFUTZST2hiSjhmVElTU2k?oc=5",
+   "s": "ダイヤモンド・オンライン",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-21"
+  },
+  {
    "t": "食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査（読売新聞オンライン）",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkUkJFN0VWeGRWaFZ6d2podmJvTm9qZndRMXZLRTNMUWFvM3phcjgydW5pUXA5SmRKa1cwR2hqX3hUMG40Q3ZNbjlibzNSbUtDNnV4X3Zod2xyLTBsa29PTHk4ckxHN0JDOEtEOE50MmF1UzFEU3JrMmtHN2ItTG8?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-20"
+  },
+  {
+   "t": "食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13NF9SLWJlandxYTNLOEdBOFZoMWNzOEtPbjB6VWJPZVpwZm93MXpiN3RsQlRidEVtREtPOU4zTHdiZkttT3c5V3I5elRodVQ1?oc=5",
    "s": "Yahoo!ニュース",
    "d": [
     "財政"
@@ -71,6 +167,16 @@
    "date": "2026-12-20"
   },
   {
+   "t": "米国務省 日本の安保3文書改定を歓迎 「日米同盟強化の前向きな一歩」",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XbnZ4SkRZdWMzNnVsbUh2ZWY4Tlk2anR4eUFYZkt4OWFjTEdSN3FJak9TSzhtdk9NQ1ZMdGx6Tmlocl9xLXAxelBWM1hUYVJWd2FUQk50dUZPNzQ?oc=5",
+   "s": "ABEMA",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-20"
+  },
+  {
    "t": "消費税１％恩恵は吹き飛ぶ 新潮が「『高市減税』に騙されるな！」花田紀凱 花田紀凱の週刊誌ウォッチング（1109）",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVmFHTm5EenlzcFMyVDhCc3U2V1ppTTdMenNJZmNha1R1NEY1V2N3cjZJQVdNeEQ4ODJ2WVFuUWRCVXJfdnFJQXpyeVJiV0FncnpGbzVYUGdjTXRsNko0VTdUbkFKZjFMbHlyTXU1NnFJYjdoaHc?oc=5",
    "s": "産経ニュース",
@@ -86,6 +192,16 @@
    "s": "西日本新聞me",
    "d": [
     "財政"
+   ],
+   "p": [],
+   "date": "2026-12-20"
+  },
+  {
+   "t": "日本、軍備増強を正式表明…米国は「歓迎」、中国は「猛反発」",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vMnFRa3NXbDNlQk9JOG81T1NXeXl1VFA3UVExYUswdlZsT3VKZ2hGYTI1OTNJR2JSeG43LWttdFRlZUktQVozUHpZMlRwMUk?oc=5",
+   "s": "매일경제",
+   "d": [
+    "外交・安保"
    ],
    "p": [],
    "date": "2026-12-20"
@@ -226,6 +342,17 @@
    "s": "読売新聞",
    "d": [
     "財政",
+    "経済・産業"
+   ],
+   "p": [],
+   "date": "2026-12-18"
+  },
+  {
+   "t": "防衛費増額方針も関連株の初動が鈍い理由 サイバー攻撃急増で対策需要への注目は続く可能性 野村證券ストラテジストが解説 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NcEJFVExkLWlDMWo0YVBjU0NydDRlbThlRWNIbFE2WEEtZnBpV21XZ2dUc2RndHJlT1RyOFgycE1XWkdtOXUxZnBFXzNabDltSUdib29qX2I2eGFqWTVZ?oc=5",
+   "s": "野村證券",
+   "d": [
+    "外交・安保",
     "経済・産業"
    ],
    "p": [],
@@ -615,6 +742,16 @@
    "date": "2026-12-16"
   },
   {
+   "t": "消費税減税関連法 参院本会議で可決・成立",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jRGMtdDN1SGNETmN6cTl0Y3VmX3l0UnotR2VHSVVpbTh1LUlvWXgyUGhzbENnNk9Wa0huODVGM01UVnhFM3RLbm9vdjNwaFp3LWNGT3YtUHdEOGxLd3Jhb1dqZmc3U0U?oc=5",
+   "s": "NHK",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-16"
+  },
+  {
    "t": "消費税減税にスーパーや消費者の受け止めは？値札交換などの負担や物価高に懸念も",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRF82by13bllfWTY5SGFyN1FpcjdpWG9PSWdFNlZ5MWtSR18xd2N3bUZlY0VfWjZkR0twVXJKcThPaERveDRoVnUwTFJZRXZxU0kwTElTUWNTOEtZbEFybXM0Y3lPYlFsX2N6Q2FHaFdmaXcyMWpINF9kZ2tUV0R6Wg?oc=5",
    "s": "日テレNEWS NNN",
@@ -993,6 +1130,16 @@
    "t": "【速報】消費減税法案が参院で可決！何が変わるのかをQ&A形式で解説",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kYzFjbkpFVVc2MTNpMnIwa0JTRS13WXB0U2thajFlMWJ6ZWk0d0JmUnBDVXh3by1RU2h0ZkNtdGY5cDVhUXVTcXRqRENrM2Q4WWdTWmRnMW9tQUh5SDNSLU44RWU?oc=5",
    "s": "税理士.ch",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-14"
+  },
+  {
+   "t": "【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと｜チームみらい【公式】",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvMzZqdTZMZktzSk5fVW5tNll6OUpFQjBORUxCQWM0NlNSWGYweEdqWWJ0OWlRUFE2VWloWWJkNDFKR2VyRE9URWdsUG8wTjRaNEdOQkcxOFV6QQ?oc=5",
+   "s": "note",
    "d": [
     "財政"
    ],
@@ -11898,6 +12045,19 @@
     "エネルギー・環境"
    ],
    "p": [],
+   "date": "2026-10-07"
+  },
+  {
+   "t": "「食料品消費税ゼロ」から「給付」へ 立憲が方針転換、物価高対策で",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFSkNEY1lRY285TGpfakx0a2xVVFNQX1pvM0w5ajdObEdGZ0lrYlF4Z2dEN1JwNjJ5UDR6dWVZUU41X01MV3NwTm5WTWlwdzBPV195UjFFV2NqRWRXUUtuTDdPZkQ4dkk?oc=5",
+   "s": "朝日新聞",
+   "d": [
+    "財政",
+    "経済・産業"
+   ],
+   "p": [
+    "rikken"
+   ],
    "date": "2026-10-07"
   },
   {
@@ -41400,158 +41560,6 @@
    ],
    "p": [],
    "date": "2026-04-01"
-  },
-  {
-   "t": "【浜岡原発】再稼働への審査データ不正操作は100件以上で遅くとも2012年頃から…中部電力が明かす(静岡)",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUjZkV1dVR0hJNWh6QXg0RkNCTkUzSkpUZHF4WlMxMVZTYVg3bmZYWmltcGFYWHZXZ2NUWXR1aW9Ld1k2YW1mQ2hwNW9LVkdfdWt2Rmt4c2V3WnVaZ0lZUEpkejNIellPYkRVMjBlTVNhTEszUXV6WDNWRkRVbzQ?oc=5",
-   "s": "日テレNEWS NNN",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "【中高所得の会社員向け】手取りはどう変わる？厚生年金「標準報酬月額」上限引き上げ（2029年に75万円へ）と税制改正の影響",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JaDBuVnRfSTlrQ2dsdm5HN0drTjBNVmluS3dHUTZWeTZ1OUw5aHlhb3gwRjZzU2RVZTc0VHdxamJEbnFKRjJzdFRsRU1SSkxVUXJmX1dOVjFoT2Z3aUZJ?oc=5",
-   "s": "寺田税理士･社会保険労務士事務所",
-   "d": [
-    "財政",
-    "社会保障",
-    "経済・産業"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "「社会保険適用拡大特設サイト」をリニューアル",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yX1IyYWtoWlNUNnpiNXFYMWRxOXdseVRuQmsyS0RvNEJlYlVQVWMtQ3pBNUpVbnozeEhMdUJYTkdrWlEwX0U1bjhDdWpqX2VpcTdKSVZpajlCekg4MllpbnVn?oc=5",
-   "s": "mhlw.go.jp",
-   "d": [
-    "社会保障"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "GHGプロトコル･SBTi･RE100新基準、再エネ追加性に違い",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CR01ZZGFUVFNlRWRKZUFSRFYtRHJBdEtFbWRaT3RRNUZDREMtOGFPcHRVdTVOZTdfX3k4Tk44cG0teFFUMzZwVktnUWxBTU5fVTRJTVFLWlVYczM0NWd5UC1vMjd3YkVUdzJvOTVmM1NBeW9lRlk4?oc=5",
-   "s": "日本経済新聞",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "2026年4月の法改正・制度変更における中小企業への影響",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wbm5lVlNUcXNsS1pOLXdSZ0RXeFJOVkswMlVIclNWODNxX2xralNxUkxCSGgtWVhKYnFUZUJCRnpSYUV5YllnU3B4eU9OSWtEWW5yd0xB?oc=5",
-   "s": "london3.jp",
-   "d": [
-    "経済・産業"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "2026年4月から変わること一覧 中小企業も対象の法改正・制度変更",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95NEJJUU5yREVwYlpjeXppMGx5amVxaGxXU21rWXpzWHNybHNzdUJNLWZXanE3ZHMzSEtlMTF4Vm14clYxRFN0TnBnb0luVDlkTVE?oc=5",
-   "s": "ツギノジダイ",
-   "d": [
-    "経済・産業"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "4月から変わる「お金の新制度」 教育“無償化”で50万円負担減も…子育て支援拡充で独身が損する？【Nスタ解説】",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zejVSWm5MdFRnN0ZGbzZGRnd1RWc1b1hKdFdGRGhxWVBXX193WXhmaTc0ZThUVV9UX1RYbW04UGh1UFJnWGEzcFZscjFmUnJLOVhodlpZYml2VEFSLTdkQml3RGtPNXlvdFNPWVFJelFTdlFj?oc=5",
-   "s": "TBS NEWS DIG",
-   "d": [
-    "社会保障"
-   ],
-   "p": [],
-   "date": "2026-03-31"
-  },
-  {
-   "t": "財政健全化目標見直し 規律の緩み広がりかねぬ",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ocmk1QjluQ3lzOW51NEJueHdseEVDVFg0ZEd4YU5tdnFlRGlHVENMUTJyeDdaWDV2OXJuekM1Q0pnVVJPcE5MajRoa3ZfcHdRVUVJVFU5Tjdydw?oc=5",
-   "s": "中国新聞デジタル",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-03-27"
-  },
-  {
-   "t": "編集委員のキーワード解説「責任ある積極財政」 | 編集委員のキーワード解説 | 目覚めよJAPAN",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TQ1o0MVhESGlldTNMNGxiaXNTeGlpejd4SzVHRVJLeEdiMW9sWl9UTnh6V19WUkpRaTltYkVzOVNGTS0zcUVJUE9fSF9xMDJXeE9PbnlWU0hJR1VzMEJQZjhvSVFWZnV6WGM0NnJBQ1pZbkw4bmc?oc=5",
-   "s": "読売新聞",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-03-25"
-  },
-  {
-   "t": "防衛省、安保関連3文書改定の主要論点示す 日米同盟の強化など",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSlcyREVGWWJ4RFdXVEdYZ3FWZGZINjBiaE5uTWZVZTdwMTRyQ2JjSXJCRzI3a3ZhQ0tnOGEwQWEteFlnVmdTT2psbV9Yc1M3bElJbnFKVDVMV3gtdHlTdE1TYVAzMXlv?oc=5",
-   "s": "毎日新聞",
-   "d": [
-    "外交・安保"
-   ],
-   "p": [],
-   "date": "2026-03-23"
-  },
-  {
-   "t": "全国の原発の状況を地図で見てみよう 2026年3月まとめ 住民の不安根強いまま、柏崎刈羽6号機再稼働",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ak0wRkE3dnlXLU44dC1tZUNjV2RUai10WUZ2MXYwVWxMdFIzV1RWMlJJRUtJT1hrelN6N1BVajlWM28tMHlNenllM3A5UFJEZzFV?oc=5",
-   "s": "東京新聞デジタル",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-03-23"
-  },
-  {
-   "t": "【経団連後援】GXフューチャー・リーグ、GX-ETS本格始動で変わる脱炭素経営 ―― 経産省と解き明かす、我が国のGX戦略",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11cnhBT25iYV9RT3JsYlJHY0phMXRmS2JYZnBZdnhtZ2Jmc0h4c21hblI3RkFnMlFnSkYycEJGeTNoZlF2ekZReFlKNHF0dw?oc=5",
-   "s": "Zeroboard",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-03-19"
-  },
-  {
-   "t": "【社会保険シリーズ】2026年の確定拠出年金の改正内容と活用法｜未来をはぐくむ研究所",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE00X1J4ZzJvV3NuVFhLWEpzbUt3TmlOUkpWYnFDS3FkM3FWZnRPY2FYOUtBbEFoa20zUzE0aUxXWnJHRVNneUJSV0dyM29ZdFRXVnZremxQNEoxbW54eVhVbjdYc0lEa0w1UFB1WFloWkNDQQ?oc=5",
-   "s": "am-one.co.jp",
-   "d": [
-    "社会保障"
-   ],
-   "p": [],
-   "date": "2026-03-19"
-  },
-  {
-   "t": "排出量取引が義務化へ｜日本のGX政策、2026年度から新たなステージへ – SDGs特化メディア-持続可能な未来のために",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjR25zcUx4aFlhRmdSNGlDSW9GQ3NjNU91ME1pc2ZEMVdBZm1obHZjRjdNTXQ3WGZ6NzliU3BwZU9sUmxSU2JRNFZGQkk?oc=5",
-   "s": "mirasus.jp",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-03-06"
-  },
-  {
-   "t": "施政方針演説から「GX」が消えた——高市エネルギー政策の静かな転換 #エキスパートトピ（大場紀章） - エキスパート",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM0tldEdtbHRPWmhqbzNwcDY2V05XeUd6WE5KdTVYeFJtOXN2bE1wMTFqd3FaNVNuZG1jQmpPZUVuN1VzOEV0OHRyMU1GMkFSN2VJNVRGbkxWalJRZDRIYTdWMjNoX0pCSnBnMTloU1hZT2xWbWRQOURRNjFlcHpfSjVDcm95WGpW?oc=5",
-   "s": "Yahoo!ニュース",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-02-27"
   }
  ]
 }
