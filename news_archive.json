@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 02:36",
- "updated_utc": "2026-12-22T02:36:16Z",
+ "updated": "2026-12-23 01:09",
+ "updated_utc": "2026-12-23T01:09:20Z",
  "domains": [
   "財政",
   "外交・安保",
@@ -21,11 +21,95 @@
  },
  "items": [
   {
+   "t": "1位の原発の安楽死［ソン・ヒョンドクコラム］",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNlMxdnpwdDc5V21OcU9wMGFwYXFmLXh3Uzh6VW5xcEpsMnFHQl9VRC01MHY5XzFDUGVXdGlZaHk0THFfdzVlcWw1R2E3amhtUDdEdlFn?oc=5",
+   "s": "매일경제",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-23"
+  },
+  {
    "t": "東電・柏崎刈羽原発で相次ぐ人身事故、死亡も 「休みは週１日か無休」作業員が証言、再稼働やテロ対策で作業規模拡大か…",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzMFZRUHh2Ry0xU1RwSVdQXzRKcGsya3lNZndHMWRjN21GN0J4N1I5SHQyZU5Qckg3Vzd2MmUzQzBOS3BmYzBqaVJDY2E3WDVYODZFY21XWXZxbVJxbjFhVUhBZWUzd2prSkF6LUpiVHg0anV6bHVuX01GeU5lT2c?oc=5",
    "s": "Yahoo!ニュース",
    "d": [
     "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "国民民主、児童手当増額を公約 統一選重点政策（時事通信）",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IaGVuTGN3aFZCRk9FYzNhZHZzeEpQOVp0QmI5cm9kUlhIc2VrSUU2UDhTTVc0d2R1TllxaTFzdm4tbDVid3NiTEZ5ZHVZX3M0UEFQcURFRHRvd01FcWxPOTBJRGhTVlR3TWFCTFFqcTdCNjR3N1l4X0oydFV2WG8?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "社会保障"
+   ],
+   "p": [
+    "kokumin"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "国民民主、児童手当増額を公約 統一選重点政策",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLWkwMXVCTUhmNG1XZTYtSzZITE1KR0VQbHk2ZFNPZFZLRTBINUs4cmhoemUwelNuYlprMXJYY3BkMVIzRm02bklzUW5aQ2x1ekk1dG50SnBrbWNXY0NaS19RTmR3MUJOem9abl9kdmY0b193alByNlM1ZDZ4MjFPNUln?oc=5",
+   "s": "時事ドットコム",
+   "d": [
+    "社会保障"
+   ],
+   "p": [
+    "kokumin"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "原発再稼働見通せぬ中、｢エネルギーの町｣維持へ 御前崎市長が赤沢経産相らと意見交換",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01TWZRdmc3bHBuQWtKSWY1ZlpIb2JXUE1Mb3Q1a1FBbHRxTzlpQ2Z1NmswN0ozbVlLcEhLbFBIQmJ2a1F6RXJOYlpwaVVqdw?oc=5",
+   "s": "静岡新聞DIGITAL",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "原発再稼働でも東電なぜ営業赤字？いつ黒字になるか聞いてみた",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XX0FISEJFXzlCRkhNX0ZYUWl3VjRUVk5ORzdGTks5Q3N1Q1VlaFhnby1waElmVU1kY2dtTUJaSHRXZ0xjaWs2SkJvYUlSSEpoRzdvNXJpU04tUVZLaExXSkFtMEZCNkFwT2xZeEl4ekxmcXBaVDRDNFQyMXVSU0E?oc=5",
+   "s": "毎日新聞",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "「将来が見通せない中で何ができるのかが大切」再稼働が見通せない浜岡原発が立地する御前崎市 水素など新エネルギー推進へ 財務省などに協力呼びかけ＝静岡",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QcTVUMTFLYWpwU1FPYXBRQmx3eEtrMnRhdWl2aUs2U3R1YlNLakxrM0ZETXVkMS1ocEozaVB0dVQwTVh1MDNlbWNTWVU1Q2YyaURiNVlMVQ?oc=5",
+   "s": "TBS NEWS DIG",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "「将来が見通せない中で何ができるのかが大切」再稼働が見通せない浜岡原発が立地する御前崎市 水素など新エネルギー推進へ 財務省などに協力呼びかけ=静岡（静岡放送（SBS））",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JVnNDOGw4b2VrTjQ1TnVRd1R0MTdFVGwyRTNRekZ3M3RMN1hTWGFuYlpZZVBGZlNMVTNLaFo4ai1mcm9LZnk5Y3J6N1V5T2U3bThqQTVJeWZXTG5Ecm45aTdMT0hGTV9BaUJPT0Y1Zjh0eWZRMTg4SUpTRWdFNmM?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [],
+   "date": "2026-12-22"
+  },
+  {
+   "t": "「一般政府」の基礎的財政収支、25年度ほぼ均衡 マイナス幅が最小",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Z2gzeko5b3o0UGxUZ2JIdUJzQmJuYXBxa2o3VXJlRndUb3RoS2xEbFB3OWJOOTdsdXowdk1RQXNraUVtQ09UQm5GM2FDWF9HOFE1eHFsMllqSWJZcW9nQ3lhNVR2bzg?oc=5",
+   "s": "朝日新聞",
+   "d": [
+    "財政"
    ],
    "p": [],
    "date": "2026-12-22"
@@ -41,9 +125,29 @@
    "date": "2026-12-21"
   },
   {
+   "t": "食料品の消費税1％を喜ぶ人が知らない「これから日本で起きること」、先に減税した国の結末とは？",
+   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fMWhiWDFyRnJ2dlI5QlBFdHRtM2JmeVpoTU9UWU50QlFRMHk4cHZUdER1dllUN0pUeUZ0eWxLYXFDdzAxTUlIWGlmTFk?oc=5",
+   "s": "ダイヤモンド・オンライン",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-21"
+  },
+  {
    "t": "米国防総省、3文書改定に「補足声明」 防衛費増額を改めて重視姿勢",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pN3dYQ0hWdmU5Y2NmYzJoVV92NFBLRmt4emtlakE4Zy13NGRoYUh6V1NVSC1ycVhJV3VZZEp0Sm1TNEdFeEJTTlBTbUt1aW9MYW50SzNwSzZET0gxU3ZxeWFwNTRxVzg?oc=5",
    "s": "朝日新聞",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-21"
+  },
+  {
+   "t": "米国、日本の防衛費増額に「歓迎」から「さらに増額」へ…態度一変の理由とは（ハンギョレ新聞）",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkRNdmhKdWlNYzF5MnN4SEVXVlpHSlJzRGlGTTJPTnV6NmVJMUVWUTYtejgtd01JZzhWVFJpWWxodUtMek1jeU9DT0RfMFV2RHJ5Slh5c0ZmM3dnbjVlUUo0YVlyWDdPNGp4QWlFb0ludjhjREhjcHZXU21Fdks4aDJvWUQyc3NWbi1Lckdn?oc=5",
+   "s": "Yahoo!ニュース",
    "d": [
     "外交・安保"
    ],
@@ -97,6 +201,18 @@
    "date": "2026-12-21"
   },
   {
+   "t": "「パワーGX戦略」の策定を 党GX実行本部が提言 | 政策 | ニュース",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45Y3VZQzdEeTVoTThVWU1qNkVta05vRE4tZWxMR1pSSkl6eFhrVXM3MU1xcmZRNnZlWGMzelBwTXhKbEtDc2hVVkNjWmtzb010YWtCbUdnNA?oc=5",
+   "s": "自由民主党",
+   "d": [
+    "エネルギー・環境"
+   ],
+   "p": [
+    "jimin"
+   ],
+   "date": "2026-12-21"
+  },
+  {
    "t": "「JERAと東芝株を売れ」株主の不満噴出でも中部電力が売却を拒否する理由…減損3000億円計上、浜岡原発の審査凍結案で遠のく再稼働",
    "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56c2JCZl9sQm9qSDNqY0UyYWZGMlluVEdYUUZkRVg1WFZDbzYtWmVoOUxQOVZYYjYtblk5ZFFFUTZST2hiSjhmVElTU2k?oc=5",
    "s": "ダイヤモンド・オンライン",
@@ -122,6 +238,16 @@
    "s": "Yahoo!ニュース",
    "d": [
     "財政"
+   ],
+   "p": [],
+   "date": "2026-12-20"
+  },
+  {
+   "t": "防衛費増と国力の方程式 「66兆円計画」は妥当か",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CNlByeTUwU19OTTVSOTVBamNsdE1MV0k4OXpyNTJFRVhRWEZOMXo1TVNOTjV2NXUxbjBYQVlLTEt3enNFZ21FU1JIbUMydWM1YnI4ZnVGRnl3U0dXTi1CTVVOd0hBakZpNHppZw?oc=5",
+   "s": "日本経済新聞",
+   "d": [
+    "外交・安保"
    ],
    "p": [],
    "date": "2026-12-20"
@@ -179,6 +305,16 @@
   {
    "t": "消費税１％恩恵は吹き飛ぶ 新潮が「『高市減税』に騙されるな！」花田紀凱 花田紀凱の週刊誌ウォッチング（1109）",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVmFHTm5EenlzcFMyVDhCc3U2V1ppTTdMenNJZmNha1R1NEY1V2N3cjZJQVdNeEQ4ODJ2WVFuUWRCVXJfdnFJQXpyeVJiV0FncnpGbzVYUGdjTXRsNko0VTdUbkFKZjFMbHlyTXU1NnFJYjdoaHc?oc=5",
+   "s": "産経ニュース",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-20"
+  },
+  {
+   "t": "消費税減税は「家計ゆとり生まず」61％ 高市内閣支持率は50％ 共同通信調査",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44N2Q4eDNuMGRwb2gzcWw4UUF0YXlXc1FZLThzZ21TV2VzNWU3UC1wUEFXRzZ4OUxXQ0lwZTB1bndtUlY4VHQ5OXBoZWs2OVY1dHV1NTIzNEFVb183V2hiT24tYXE4WDJjeU9fZ28zZ3dPU0kyQUE?oc=5",
    "s": "産経ニュース",
    "d": [
     "財政"
@@ -300,6 +436,16 @@
    "t": "安保３文書改定「歓迎する」＝日米同盟強化への一歩―米国務省",
    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eC1Ic0N0RFJWaUF3cTV5QVliQ1RfZ2Z3MDdTdmVCTVVZYkQxUUo2NUtHR1Y2djI4OWNpMjMxMzliQUZoRHNJQWtFa1BWSnIwTnF6dWdma2lzdzJOY2JZ?oc=5",
    "s": "Excite エキサイト",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-19"
+  },
+  {
+   "t": "安保３文書改定「歓迎する」 日米同盟強化への一歩―米国務省",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjWFRwWVdNZVlTM211NlJCT1c4UHk4Z1daWWQ3b3FIZEwybWVXR2NiWHFlYnJkMTUwUm5Rd2w2WjdVSl9lZFpCZDFaTGc4bWYzOWtBMTFGdHlfa1otX2g4cVpoNA?oc=5",
+   "s": "時事ドットコム",
    "d": [
     "外交・安保"
    ],
@@ -12052,8 +12198,8 @@
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFSkNEY1lRY285TGpfakx0a2xVVFNQX1pvM0w5ajdObEdGZ0lrYlF4Z2dEN1JwNjJ5UDR6dWVZUU41X01MV3NwTm5WTWlwdzBPV195UjFFV2NqRWRXUUtuTDdPZkQ4dkk?oc=5",
    "s": "朝日新聞",
    "d": [
-    "財政",
-    "経済・産業"
+    "経済・産業",
+    "財政"
    ],
    "p": [
     "rikken"
@@ -41412,154 +41558,6 @@
    ],
    "p": [],
    "date": "2026-04-02"
-  },
-  {
-   "t": "新潟知事「誤りではない」 原発広報リーフレット、市民団体の指摘に [新潟県]",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYS1yejcycXZxNW5DeXV3SkxQcTBIQjd4ZGQ1eW04OTVuNHplc2l2Q013cUxhQW5QWUhUZjVTdFZJTW9OQzFJMVNkbllBZm9aWWhGaXBaZkU4UXBDUE1jSUJOTmhGN00?oc=5",
-   "s": "朝日新聞",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "導入３７年 消費税 怒りの行動/東京・新宿 物価高・軍拡に不満 | しんぶん赤旗",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MY2ZBOGFOTXROSVItYVVoSEs5OVZvZW1PS1B4YW9WaGFBQmlEQmg5UDRSNlc4MjhhLUh2NnZyNEhPQUMwM2lXZzhfWTMzRW1MOFZTdUstZldrdlI0S2Zpa2hFaERmZjZsTTZXdURwaXkxN3RV?oc=5",
-   "s": "jcp.or.jp",
-   "d": [
-    "財政",
-    "経済・産業"
-   ],
-   "p": [
-    "kyosan"
-   ],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "原発再稼働で人手必要な北電 新入社員の数は年々増加中 期待感を胸に…北海道内各地で入社式",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoMW5zeFVDWnpmMXFlLUZDTnVEMkNDVzhQZF9WSGFkcTJhN1VTN1ZZaWtId3hwenAtOWFZNGxTTHdRUTFQMWhpaVFLSWtmaHV0anV4NXRKNExGZE0ySDA4U3I1cmc1MTBxUG1FMllOclJIeFFNdzdvcGVmZmJHRUE?oc=5",
-   "s": "Yahoo!ニュース",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "ホルムズ海峡封鎖 日本のエネルギー安全保障、「蓄える力」高めよ",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MZXRyR0RZYWRrZ1JiZTI5Y1RRZnhhZTZVcXFXWXJuaVdIQXhFTXBWOE9MelVZV1dOdk4wS2E1aHJuUE42cXR3Y1RVQzJOV1N1N3BQbTZaeW8zS0Y3eUQ3THFrNzJndTg?oc=5",
-   "s": "日経ビジネス電子版",
-   "d": [
-    "外交・安保"
-   ],
-   "p": [],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "ドイツの年金改革と株式投資 ～ドイツ国民の現金信奉は変わるか？～ | 田中 理",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40SS1KazFxLUVWNWdIWDFvWG9RMnBjWFUwUnphQXY5NTlIM1N6TUg5RTdWUGxwRHVGNm5IU2kzNlBjRExQdVVnRDJCOTRtdVB2SE5aSWh4TFBxNUE?oc=5",
-   "s": "第一ライフ資産運用経済研究所",
-   "d": [
-    "社会保障",
-    "経済・産業"
-   ],
-   "p": [],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "【日仏首脳会談】対中抑止へ連携多角化 「太平洋の友人」位置付け",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YaXF0SGRqV1dfTkZMS3RGUVlFMURITW00bERNSWJ2NTZfblFXZ3R2T0JmM3gwd3UyM1VKUktoS25tWHZQeGU5RThQWFlMWF9ndklfMnVab0FiSEVGM1E?oc=5",
-   "s": "沖縄タイムス社",
-   "d": [
-    "外交・安保"
-   ],
-   "p": [],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "【日仏首脳会談】対中抑止へ連携多角化 「太平洋の友人」位置付け",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SYTJiZVVqbzBhZ0xIQVZhRmh4LTYxR0ZfWW92WVhrWk5VVENKZ3ZKcEc5T0t6TGNCb1lzVkRvUWZraUQ1TDVhZTR1Z0NMZw?oc=5",
-   "s": "静岡新聞DIGITAL",
-   "d": [
-    "外交・安保"
-   ],
-   "p": [],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "「汚染土」を「品川区や大田区に...」 れいわ・奥田共同代表、石原宏高環境相に地元選挙区受け入れの「覚悟」問う",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HdDhXanZQVG1HdEYtQUd5cy1LbDFrOHRQNk1pY1MtenU1VFp4ekhZbGlqZ2NJZ3VnYTFVWFlHMWp1Zmx3dFRHZnpJZklQeVFmUjRCQl96cGcxQjEwQmdR?oc=5",
-   "s": "J-CAST ニュース",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [
-    "reiwa"
-   ],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "「新たな日本の政治のロールモデルに」 旧二階派議員らの政策研究会「総合安全保障研究会」初会合 会長に武田元総務大臣",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UaGVCM3plM1Y4LWJIYlM4UGgtYnhoclR4WUdYTjM2ZFpNRTM0N3RzNnBJWEk3QWtWaDA2MUQ3eV9lMUdva2pGQlVyeUVoU1BPSGxmeTdLTzlNZ1ZvUnk3eGs0OWNKZGJUaHl3OS1oRUdaZzNL?oc=5",
-   "s": "TBS NEWS DIG",
-   "d": [
-    "外交・安保"
-   ],
-   "p": [
-    "jimin"
-   ],
-   "date": "2026-04-02"
-  },
-  {
-   "t": "幼児教育・保育の無償化(施設等利用給付) | こしがや子育てネット",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSktvSTBHS2E0YWhndXJEOXVSOVp0TnRGeGl6VnZOV2lLelh1Z0pyaU1GV05zOW83bWwyRVFGUmdQNDVWRXhoM25DdkZ3dWZSVExKblp1aW45MDNkZXh3VVRXRENRc1A5V0dUU19TcmVYTGtJS2N6TURud3dUSExyaEdrdDdNSmp4Z05TeHdsTG8?oc=5",
-   "s": "city.koshigaya.saitama.jp",
-   "d": [
-    "社会保障"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "原発「テロ対策施設」の設置期限延長を了承 「営業運転開始」から5年以内へ 原子力規制委員会（日テレNEWS NNN）",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nOE50LUFuQnFNeWc0WnRKcnRMcXI4em1RVGc3em52N1I5cHdNUXBweVhSZXBCalhKRnlRVV82aTBNODdUclFXNjdwLTVrQ3U1MUw2TExhVm0xcTM1RWV4N2hLQ3pwTUdrNGF0MVpFaFFJeWI4bXJZTEJ1b2I0VUk?oc=5",
-   "s": "Yahoo!ニュース",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "北海道電力、GX推進機構の債務保証付きトランジションローン締結",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HY1Y3aUJ6UkhNeGdxT1V6cjdEajdicXNwTnNEenMxNzNBTUZMa3c4a0pNSHpBakVlX21fT25RME1USEkxbFpPOWJSSzF6dW5NbWVBeV9td0FZTHJzX2xoV29Ca2laQ0dY?oc=5",
-   "s": "マイナビニュース",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "令和8年度国民年金法改正",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkdtZE9aNlc0MWRMR2pnM1RqVXVkVkJsT3NYT0NHOG5lSUJKcDdwUzlvOVFnZ0Z1WG1USzZWci12QmJOYUw4a0dpdE5INzVyaXRvbHpMdUZNTGFqY1NJVXBmZDFkUUIxcGVMYTN5TXo0TEtsT2NfSzZhaVZKX1g2eGhManlfYnFiVWNEVmdLRm1ONE41WVI1UldVeTFOaXJpak1XRzlPSUlXM1VpZUJoTElKX1FPNHdm?oc=5",
-   "s": "city.fukaya.saitama.jp",
-   "d": [
-    "社会保障"
-   ],
-   "p": [],
-   "date": "2026-04-01"
-  },
-  {
-   "t": "たばこ増税の春に思う 明治以来の軍事とたばこの悲しき歴史 [鹿児島県]",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15NTh4YWFlOVJaNTVtOUpESjE0Vm9ObDVZZ1JDQlRFNzJTWnYtWmJiX0M1UmNib1VRSmRCNXRHTGlqaGZydnB1ZTF1TmhGTFFHTUpfVllxM2NfTE5mVS1WQ1NfVzVmUjg?oc=5",
-   "s": "朝日新聞",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-04-01"
   }
  ]
 }
