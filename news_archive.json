@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 00:27",
- "updated_utc": "2026-12-27T00:27:53Z",
+ "updated": "2026-12-28 00:48",
+ "updated_utc": "2026-12-28T00:48:02Z",
  "domains": [
   "財政",
   "外交・安保",
@@ -20,6 +20,48 @@
   "sansei": "参政"
  },
  "items": [
+  {
+   "t": "食料品の消費税減税 100%転嫁！？",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDTW9xcGdORUg4aUJqd3RvVWpUWGZEYy1qb2RNUEcxYnQ5d2JBTW9VQ0ZRMGhHOEFyMG5NSUp3cV8tVGxUNURLRGN5THRxek9wMkFUdGtISTlYc2lfQnhZ?oc=5",
+   "s": "選挙ドットコム",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-27"
+  },
+  {
+   "t": "消費税減税、ほんとに大丈夫？｜2年後ほんとうに戻せるのか問題｜給付金は経済効果があるか",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sbjk1Umg3WEY3NHZKbzJnMHg4cjVXUFBwTXNmTGg5Tzd6REZVYm1qbVp3VGdzc1lkMGRpbFEzUUg1LVRaRS1NVXMyRkxsTUt4?oc=5",
+   "s": "新潮QUE",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-27"
+  },
+  {
+   "t": "消費税減税 高市政権の高転びか 「消費税減税」逆転可決の顛末",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE14Y0xOV0NJaU9VVm1nOFNleDZ2U3JYU3VtRHlCTktZUDh2RzJXVW8zREY1dzBibWZNc1B0S3ZNZzhib0Rsa09QOVNLbHVtMmdDNTdPYWJ4RmhKMnU2WG02dGZON3NEQVF4YlhQTTRfaEw2dw?oc=5",
+   "s": "毎日新聞",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-27"
+  },
+  {
+   "t": "政策協定基づく予算編成を要望 公明党が知事に",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUHU0cHRkUHpyZ1hHNkNLNXlzMjdCTjVHcGpacGh5cUdtQ0xGQVZIXzR3eW82S2xRWUxVRG1uYjIwWGRXVHJKeWo4RXFrRXR6NnZVY09PUGk1MElyS3llRg?oc=5",
+   "s": "琉球新報デジタル",
+   "d": [
+    "財政"
+   ],
+   "p": [
+    "komei"
+   ],
+   "date": "2026-12-27"
+  },
   {
    "t": "自民党の憲法改正キーマンに単独インタビュー 9条議論は「かつてない密度」、起草一歩手前の条文とは？",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tVTZJeWNaT2lHX2JGbEVyZ0IxYTB1X0xOcDRqWldjUDBtcTIwSFk5ZXBoYXdiY2luSXpyNHRXb0lrRzZRZW9ZaTlNbzVRWmhwdG1HdW9aRUhwQ0VRUWR1bFEzbTNXenJWY2pxUDd3?oc=5",
@@ -136,11 +178,31 @@
    "date": "2026-12-25"
   },
   {
+   "t": "消費減税2年間の財源、27年度は確保も…その先に待つ大幅減収（毎日新聞）",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1N3E3WXNhemltemFvbXpiZXNMMzRYUTc4SmZpNlllUWh1dzZ5bUtoWE56ZVlRQ1JMWEswa2JZdlZyZzA5NU1PNVdBa01McHlPeEJUWTRQSEd0UVdmalB6Z3ZMLVJYRjFjTmJnOUZyWDJwLTBsQW1lVjJWQXZxWGc?oc=5",
+   "s": "Yahoo!ニュース",
+   "d": [
+    "財政"
+   ],
+   "p": [],
+   "date": "2026-12-25"
+  },
+  {
    "t": "消費減税2年間の財源、27年度は確保も…その先に待つ大幅減収",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tanFUYW5MMTRFX1ItNVBLQnBmLWJnMjVrRm5mT2NwSU9aOHprMElzSWE2WmxWdXphUU9aRjRYT2Y0YmN6alNuekJBUERyaFVIWVBTcThPNUFPMlEzZlZhUW9USjFENjNW?oc=5",
    "s": "毎日新聞",
    "d": [
     "財政"
+   ],
+   "p": [],
+   "date": "2026-12-25"
+  },
+  {
+   "t": "年金制度は本当に公平か…「不公平」と言われる３号年金の見直し議論が開始… でも廃止は難しい？取材して分かった実情",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OektCbGp5VkxwNVl4aXlvUUw4MUh1cmh2aWhPRXl3eTI0NXZEbEJoMFQ5TU5YaXpSTW5OOWZETGV3bURwS3J3MFF0OWVRcDNxZ0tjRXk4R0VPd0U1YzlGNjBDX3J3QkhtNXJrejI0Q2NrV1J6QWlj?oc=5",
+   "s": "山陽新聞",
+   "d": [
+    "社会保障"
    ],
    "p": [],
    "date": "2026-12-25"
@@ -986,6 +1048,26 @@
    "t": "米国務省 日本の安保3文書改定を歓迎 「日米同盟強化の前向きな一歩」",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CV005R19mSzRkSnQ2RlF1Tzl6NGduTlRhODdkNFlnenZja2I0d01aMWhUVzdsaVI0MW10XzYzQ1R2Qmp6aE11aHlvM00wbkJ3VmdlZnNB?oc=5",
    "s": "KFB福島放送",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-19"
+  },
+  {
+   "t": "米国務省 日本の安保3文書改定を歓迎 「日米同盟強化の前向きな一歩」",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SVUpKLVZ5S3BKY2lTQ3llbjZrR1I4ZU5fWFhmdmllTzBjRmFyQU9rc1lXZW1DSXh3OF9xNnZwUmd6dmJrMHRSNFZhR21hRW1LWjUyczdQbUVLcDdLalJ6RnBHbFl5UUct?oc=5",
+   "s": "HOME広島ホームテレビ",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-19"
+  },
+  {
+   "t": "米国務省 日本の安保3文書改定を歓迎 「日米同盟強化の前向きな一歩」",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnMWNHZ3BOdnlhR0cyMFlwOW1kRXl3ZHZJM0NyZC14WG1KSFF1VlVMSFhLVG5wNy1mWGRMUXpkMzFDQWg0dVV0UlIxdTNRX2JQelpxaGpUWUs?oc=5",
+   "s": "NCC長崎文化放送",
    "d": [
     "外交・安保"
    ],
@@ -3740,6 +3822,16 @@
   {
    "t": "＜独自＞防衛費5年で60兆円以上、当初56兆円案から増額へ さらなる積み増し探る",
    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblNSaWJTNUt0N1JxYXU5bTFVMmVOTWFnMklaazFUTVNXVkV6OVlXYWY3ODNYNThfZWRmRFBfRERFUVFOemFCempKaEs2dy1DVjlOQVpqWXhiUEpSaV9IQlhValZZX3JqVHRRWndKd2NVMGhVbWlxWGdZLXlnOEZtUTVRODk1QW1RVjFIQw?oc=5",
+   "s": "産経ニュース",
+   "d": [
+    "外交・安保"
+   ],
+   "p": [],
+   "date": "2026-12-03"
+  },
+  {
+   "t": "＜独自＞防衛費5年で60兆円以上、当初56兆円案から増額へ さらなる積み増し探る",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOE44MUhCRFcyeV9Zci1CLXJTNkQ5Qi1NV2lsbWlfVHM5bjR6T2g3bW9xNko5WlRxODVmcVhOVzBXSDFFblk0OTdfeHQ4ZDd1clMtSXVSOHV6X3paNG83a2pqVExBV2UxTkJZaXNOd0JKZEhudktjQXFBbklxLUFKSWxUWnNVT2N5VWhNeWdRYTM5eUxwVFRCWFRnN1dLQmpxLWRsYzdxZTJtdFNXeWJtRw?oc=5",
    "s": "産経ニュース",
    "d": [
     "外交・安保"
@@ -41447,98 +41539,6 @@
    "s": "読売新聞",
    "d": [
     "憲法"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "経産省 エネ研 Tier１企業が語る、再エネ導入の最前線【第37回PVビジネスセミナー開催レポート】",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLODBsbE0yam1fRkZ5VGg1QXF1bWNFSFYyRVNjQkl5X2g1VW03RVRZZ2VEQndnSXhxMm9veE9SWHg2Q3BVX1V2WGVCaWs?oc=5",
-   "s": "ソーラージャーナル",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "消費税減税、産業界の異論噴出 システム改修１年、コスト重荷に―国民会議",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2R5S0ZlRXFhZzZnRzZKQ0ZLbENLNy1pbWptbXVBRzAydkVuUEpTTmNsRFJxdkZydUc1QUxPLVVKdWd5S2FmS2E1cUpXUHpXMWN3WUMyNUtPNDd4cHp2NURkX0FJMHJ2bU5KeTEtU0VIV2RRLW1NRE1adWxmMmJUajNR?oc=5",
-   "s": "時事ドットコム",
-   "d": [
-    "財政",
-    "経済・産業"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "消費税減税、産業界の異論噴出 システム改修１年、コスト重荷に―国民会議",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OUVNNd0xJM3Nld3FTaFFNZjN3T1Z3Wm04Vk42dlNYRGxtWlJJVVNRaDR5d3hrcHhpVkdISFpHSTlNQ0dsMHNmeTVDWTBFQjVnNDkxdFpWdTI1ZDZ0ZjBOZ2s1NA?oc=5",
-   "s": "時事ドットコム",
-   "d": [
-    "財政",
-    "経済・産業"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "消費税減税 実務者会議 早期実施に懸念も自民・維新実現目指す",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdWF2ejE1ZnVYZ3hHQWRsb1VIVzlHQkdPbHRKOG9MaUZOa2o1aEZ6S2hHTFU5VHR6SXVPSkhBVnJ1U3hpenZxQVZGcUpodWVxZC1RVTNzdzlYSVdFQVRB?oc=5",
-   "s": "NHKニュース",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "消費減税を吹っ飛ばせ",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aaTRpdm5Kb09Fc1dqVFBINk8zb3RNVmdpX0tnaGZGVTNhYk1QU19ZVEg5bFZaTTlaSnZLYVdIcWZMTVdOc0lZTGhNaEZPRVRYa2RHb3hKa1pGVmJpcGs4YnNmU0VyQUdNem1lZg?oc=5",
-   "s": "日本経済新聞",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "消費減税の実現は早くて27年秋頃か 26年度中の開始は困難な見通し レジシステムの改修・人手不足が課題",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00MHJoWE11QWJpZm80UXlrSWQwd0w4c0hQU1RmUmZuQjJCdVRzZUZ3aGhQaDh0cWpQZlAtTFM4d1YyT3hNU1NGaXpJdEZ6dw?oc=5",
-   "s": "FNNプライムオンライン",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "海外では素早く気軽に消費減税？ 変化を嫌う日本が抱える課題とは",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xSkpHN19TRVd0a19waXpvQUZhcmlNTEc1VGFIRDF1THRvLVNVajYwLWQxNVhpRGZrMUlWX2lCclI0RzFTM0ZhZkVILXBZdXNsSlZvWmtwWnI1S3h3S2pGcUYwcGxyc3M?oc=5",
-   "s": "朝日新聞",
-   "d": [
-    "財政"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "柏崎刈羽原発ＵＰＺ内の7市町の協議会発足、14日に初会合 交付金対象地域の拡大など要望へ",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wVDNnTGl4bmZCZHZzVnRwbzVvZl9YV1llWXVpZzlLb0FjM3RKQTZfTUVzY1hkeG9iUVRJcTZrc21kSnVaMTVwbXdobW10YjVxTHRsRWhvbEE3VDluU1E?oc=5",
-   "s": "新潟日報",
-   "d": [
-    "エネルギー・環境"
-   ],
-   "p": [],
-   "date": "2026-04-09"
-  },
-  {
-   "t": "後期高齢者の「金融所得」をばっちり把握、窓口負担を重く…高市政権が狙う「医療保険改革」審議スタート",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FVTA0SWZaYmo0eF9mdEMyR1FYdnJmMV9DanRaTkl3anM5SXhIY2FsV3JWTHB0cHVic0gtSUwtR2xHYmloNC1tS2YzbTU2b00yZ3E0?oc=5",
-   "s": "東京新聞デジタル",
-   "d": [
-    "社会保障"
    ],
    "p": [],
    "date": "2026-04-09"
